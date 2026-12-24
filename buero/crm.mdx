@@ -6,6 +6,8 @@ keywords: ["propstack", "onoffice", "flowfact", "schnittstelle", "import", "makl
 
 Ein CRM ist das Programm, in dem dein Büro Kontakte und Immobilien führt. Ist es verbunden, übernimmst du Objekte mit wenigen Klicks, statt sie abzutippen.
 
+Diese Funktion ist für Maklerbüros gedacht.
+
 <Note>
   CloseFlow schaltet diese Funktion für jedes Büro einzeln frei. Fehlt unter **Büroeinstellungen** der Punkt **CRM-Anbindung**, schreib an [{{supportEmail}}](mailto:{{supportEmail}}).
 </Note>
@@ -17,7 +19,7 @@ Ein CRM ist das Programm, in dem dein Büro Kontakte und Immobilien führt. Ist 
 | Objekte mit Bezeichnung, Anschrift und Art übernehmen | Änderungen laufend abgleichen |
 | Kaufpreis, Wohnfläche, Zimmer und Baujahr als Vorschlag mitbringen | Bilder und Unterlagen übernehmen |
 | beim Einladen nach Kontakten suchen (nicht bei FLOWFACT) | Termine, Status oder Notizen zurückschreiben |
-| neue Kontakte im CRM anlegen, wenn du es ankreuzt (nicht bei FLOWFACT) | bestehende Kontakte ändern oder löschen |
+| neue Kontakte im CRM anlegen, wenn du das Häkchen stehen lässt (nicht bei FLOWFACT) | bestehende Kontakte ändern oder löschen |
 
 ## Verbinden
 
@@ -41,7 +43,7 @@ Das kann nur die Inhaberin oder der Inhaber. Du brauchst einen Zugangsschlüssel
   </Step>
 </Steps>
 
-Steht dort „Verbunden“, darf CloseFlow Objekte lesen. Weitere Rechte erteilst du darunter einzeln, etwa **Kontakte suchen**. Dafür braucht auch der Schlüssel im CRM Rechte auf Kontakte.
+Steht dort „Verbunden“, darf CloseFlow Objekte lesen. Weitere Rechte erteilst du darunter einzeln, etwa **Kontakte suchen**. Dafür braucht auch der Schlüssel im CRM Rechte auf Kontakte. Siehst du **Kontakte suchen** nicht, hat CloseFlow die Kontakte für euer Büro noch nicht freigeschaltet. Schreib an [{{supportEmail}}](mailto:{{supportEmail}}).
 
 <Warning>
   Mit dem Recht „Kontakte suchen“ findet jede Person im Büro Kontakte aus eurem ganzen CRM, auch wenn sie dort sonst nur ihre eigenen sieht.
@@ -53,20 +55,24 @@ Steht dort „Verbunden“, darf CloseFlow Objekte lesen. Weitere Rechte erteils
 2. Setze Häkchen bei den Objekten und klicke auf **Ausgewählte übernehmen**.
 3. Öffne danach das Objekt und dort **Daten**. Prüfe die Vorschläge und klicke auf **Alle Vorschläge aus dem CRM übernehmen**.
 
-Hat sich im CRM etwas geändert, übernimm das Objekt noch einmal. Es entsteht kein zweites. Was du schon bestätigt hast, bleibt unverändert.
+Haben sich Kaufpreis, Wohnfläche, Zimmer oder Baujahr geändert, übernimm das Objekt noch einmal. Du bekommst neue Vorschläge, und es entsteht kein zweites Objekt. Bezeichnung und Anschrift änderst du selbst, am Objekt oben über **Bearbeiten**.
 
 Auch beim [Anlegen eines Kaufvorgangs](/buero/kaufvorgang-anlegen) kannst du ein Objekt direkt aus dem CRM wählen, außer bei FLOWFACT.
 
 ## Kontakte beim Einladen
 
-Beim Einladen erscheint ein Suchfeld für euer CRM. Gib mindestens drei Zeichen ein und wähle die Person. Gibst du jemanden von Hand ein, kannst du ankreuzen, dass der Kontakt im CRM gespeichert wird.
+Beim Einladen erscheint ein Suchfeld für euer CRM. Gib mindestens drei Zeichen ein und wähle die Person.
+
+<Warning>
+  Gibst du jemanden von Hand ein, ist das Häkchen zum Speichern im CRM schon gesetzt. Entferne es, wenn die Person nicht ins CRM soll.
+</Warning>
 
 ## Wenn etwas nicht klappt
 
 | Du siehst | Das hilft |
 | --- | --- |
 | „Das CRM hat diese Zugangsdaten abgelehnt.“ | Kopiere den Schlüssel noch einmal, ohne Leerzeichen am Anfang und Ende. |
-| „Neu verbinden“ | Der Schlüssel gilt nicht mehr. Trenne die Verbindung und verbinde mit einem neuen. |
+| „Neu verbinden“ | Der Schlüssel gilt nicht mehr. Trenne die Verbindung und verbinde mit einem neuen. Die Rechte für Kontakte erteilst du danach noch einmal. |
 | „übersprungen: Bezeichnung oder Anschrift fehlt im CRM“ | Ergänze Bezeichnung, Straße, Postleitzahl und Ort im CRM. |
 | „Kein Objekt gefunden.“ | Suche nach Straße, Ort oder Objektnummer. |
 

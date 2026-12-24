@@ -64,3 +64,15 @@ Code oder in der App nachgesehen wurde. Fehlt eine Angabe, wird sie weggelassen 
 - Aufbewahrungsfristen und Aussagen zur Löschung, solange sie nicht festgelegt sind.
 
 Marke, Farben und Logo: `../closeflow/docs/marke/regeln.md`.
+
+## Vor dem Start prüfen
+
+- Hilfe-Adresse: steht einmal als `supportEmail` in `docs.json`. Sie muss zu der Adresse in den E-Mails der App passen.
+- Listen der Unterlagen, Aufgaben und Angaben: Sie geben den ausgelieferten Katalog wieder. Weicht der Katalog im
+  Betrieb ab, die Seiten `buero/objektunterlagen`, `buero/phasen`, `buero/aufgaben`, `kaeufer/welche-unterlagen` und
+  `verkaeufer/welche-unterlagen` anpassen.
+- `buero/auswertung`: stimmt nur, wenn die Auswertung im Betrieb läuft.
+- Lesertest: drei bis fünf Personen je Rolle lösen eine echte Aufgabe nur mit diesen Seiten. Zuerst Einladung,
+  Sichtbarkeit der Unterlagen und die Zeit zwischen Notartermin und Zahlung.
+- Fachliche Durchsicht der Seiten zu Notariat, Kaufpreis, Förderung und der Begriffe.
+- `main` und `vorschau` zusammenführen: `index.mdx` und `style.css` kommen aus `vorschau`.

@@ -10,10 +10,10 @@ Unter **Aufgaben** stehen alle offenen Aufgaben des Büros. Einen Teil legt Clos
 
 <Steps>
   <Step title="Dialog öffnen">
-    Öffne **Aufgaben** und klicke auf **Aufgabe anlegen**. Im Kaufvorgang und am Objekt geht es genauso.
+    Öffne **Aufgaben** und klicke auf **Aufgabe anlegen**.
   </Step>
   <Step title="Aufgabe beschreiben">
-    Schreib in das Feld **Aufgabe**, was zu tun ist. Wähle bei **Gehört zu** den Kaufvorgang oder das Objekt.
+    Schreib in das Feld **Aufgabe**, was zu tun ist. Wähle bei **Gehört zu** den Kaufvorgang oder das Objekt. Im Finanzierungsbüro wählst du immer einen Kaufvorgang.
   </Step>
   <Step title="Person und Termin festlegen">
     Wähle bei **Zuständig** eine Person, auch wenn du es selbst bist. Voreingestellt ist „Niemand“. Trage bei **Fällig** Datum und Uhrzeit ein.
@@ -26,6 +26,8 @@ Unter **Aufgaben** stehen alle offenen Aufgaben des Büros. Einen Teil legt Clos
   </Step>
 </Steps>
 
+Du kannst eine Aufgabe auch direkt im Kaufvorgang unter **Ablauf** oder am Objekt unter **Aufgaben** anlegen. Dann entfällt **Gehört zu**. Das hilft auch, wenn ein älterer Kaufvorgang in der Auswahl fehlt, denn dort stehen nur die 25 neuesten.
+
 Die zuständige Person bekommt keine Nachricht, wenn du ihr etwas zuweist. Sag ihr Bescheid oder setze eine Erinnerung.
 
 Den Titel kannst du später nicht ändern. Bei einem Fehler überspringst du die Aufgabe und legst sie neu an.
@@ -37,15 +39,27 @@ CloseFlow führt diese Aufgabe selbst. Unter ihr steht, wodurch sie sich erledig
 | Aufgabe | Erledigt sich, wenn |
 | --- | --- |
 | „Käufer einladen“ | die erste Einladung verschickt ist |
-| „Zusage des Käufers abwarten“, „Kaufinteresse bestätigen“ | die Käuferseite beigetreten ist |
+| „Zusage des Käufers abwarten“ | die Käuferseite beigetreten ist |
+| „Kaufprozess weiterführen“, „Abschluss bestätigen“ | du den Kaufvorgang abschließt |
+
+Nur im Maklerbüro:
+
+| Aufgabe | Erledigt sich, wenn |
+| --- | --- |
+| „Kaufinteresse bestätigen“ | die Käuferseite beigetreten ist |
 | „Finanzierungsbestätigung entgegennehmen“ | du die Bestätigung bestätigt hast oder die Beratung zugesagt hat |
 | „Notartermin vereinbaren“ | du den [Termin eingetragen](/buero/notartermin) hast |
 | „Kaufvertragsentwurf beim Notariat anfordern“ | du das Feld **Entwurf verschickt am** ausgefüllt hast |
-| „Eckdaten des Objekts erfassen“ | Bezeichnung, Art und Wohnfläche eingetragen sind |
+| „Eckdaten des Objekts erfassen“ | Bezeichnung, Art und Wohnfläche eingetragen sind. Die Art steht oben am Objekt unter **Bearbeiten**, die Wohnfläche unter **Daten** bei „Gebäude“. |
 | „Kaufpreis festlegen“ | der Kaufpreis unter **Daten** steht |
 | „Objektbeschreibung verfassen“ | das Objekt eine Beschreibung hat |
 | „Objektunterlagen vollständig hochladen“ | alle Pflichtunterlagen am Objekt bestätigt sind |
-| „Kaufprozess weiterführen“, „Abschluss bestätigen“ | du den Kaufvorgang abschließt |
+
+Nur im Finanzierungsbüro:
+
+| Aufgabe | Erledigt sich, wenn |
+| --- | --- |
+| „Finanzierungsentscheidung eintragen“ | du unter **Finanzierung** eine Entscheidung eingetragen hast, auch eine Absage |
 
 „Persönliche Daten prüfen“ bestätigt die Käuferseite in ihrem Portal. Du kannst diese Aufgabe auch selbst abhaken.
 
@@ -59,6 +73,7 @@ Aufgaben von CloseFlow haben am Anfang keine Frist. Von selbst wird deshalb nich
 
 ## Eine Aufgabe ist verschwunden
 
-- Sie ist erledigt oder übersprungen. Du findest sie im Kaufvorgang unter **Ablauf** oder am Objekt unter **Aufgaben**. Dort kannst du sie wieder öffnen.
+- Sie ist erledigt oder übersprungen. Du findest sie im Kaufvorgang unter **Ablauf** oder am Objekt unter **Aufgaben**. Übersprungene und selbst abgehakte Aufgaben holst du dort mit **Wieder öffnen** zurück. Was CloseFlow selbst erledigt hat, nicht.
+- Der Kaufvorgang ist abgeschlossen oder abgebrochen.
 - Ein Filter ist aktiv. Klicke auf **Alle**.
 - Das Objekt ist [archiviert](/buero/objekt-anlegen#ein-objekt-archivieren). Dann sind alle seine Aufgaben ausgeblendet.
