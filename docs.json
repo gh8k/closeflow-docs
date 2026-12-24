@@ -38,10 +38,209 @@
       {
         "language": "de",
         "default": true,
-        "groups": [
+        "tabs": [
           {
-            "group": "CloseFlow",
-            "pages": ["index"]
+            "tab": "Start",
+            "groups": [
+              {
+                "group": "CloseFlow verstehen",
+                "pages": [
+                  "index",
+                  "start/was-ist-closeflow",
+                  "start/ablauf",
+                  "start/wer-sieht-was"
+                ]
+              },
+              {
+                "group": "Zugang",
+                "pages": [
+                  "zugang/einladung-annehmen",
+                  "zugang/ist-die-e-mail-echt",
+                  "zugang/anmelden",
+                  "zugang/konto-und-daten"
+                ]
+              },
+              {
+                "group": "Für das Notariat",
+                "pages": [
+                  "notariat/unterlagen-abrufen"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Für Käufer",
+            "groups": [
+              {
+                "group": "Einstieg",
+                "pages": [
+                  "kaeufer/erste-schritte"
+                ]
+              },
+              {
+                "group": "Unterlagen",
+                "pages": [
+                  "kaeufer/welche-unterlagen",
+                  "kaeufer/unterlagen-hochladen",
+                  "kaeufer/unterlage-abgelehnt"
+                ]
+              },
+              {
+                "group": "Angaben und Finanzierung",
+                "pages": [
+                  "kaeufer/angaben",
+                  "kaeufer/daten-freigeben",
+                  "kaeufer/foerderung"
+                ]
+              },
+              {
+                "group": "Gut zu wissen",
+                "pages": [
+                  "kaeufer/zu-zweit-oder-als-firma",
+                  "kaeufer/notartermin-und-danach",
+                  "kaeufer/kontakt-und-ende"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Für Verkäufer",
+            "groups": [
+              {
+                "group": "Einstieg",
+                "pages": [
+                  "verkaeufer/erste-schritte"
+                ]
+              },
+              {
+                "group": "Unterlagen",
+                "pages": [
+                  "verkaeufer/welche-unterlagen",
+                  "verkaeufer/unterlagen-hochladen",
+                  "verkaeufer/wer-ihre-dateien-sieht"
+                ]
+              },
+              {
+                "group": "Gut zu wissen",
+                "pages": [
+                  "verkaeufer/notartermin-und-ende"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Für Maklerbüros",
+            "groups": [
+              {
+                "group": "Einstieg",
+                "pages": [
+                  "buero/erste-anmeldung",
+                  "buero/buero-einrichten",
+                  "buero/arbeitstag"
+                ]
+              },
+              {
+                "group": "Objekte",
+                "pages": [
+                  "buero/objekt-anlegen",
+                  "buero/objektunterlagen"
+                ]
+              },
+              {
+                "group": "Kaufvorgang führen",
+                "pages": [
+                  "buero/kaufvorgang-anlegen",
+                  "buero/parteien-einladen",
+                  "buero/phasen",
+                  "buero/aufgaben",
+                  "buero/angaben"
+                ]
+              },
+              {
+                "group": "Unterlagen",
+                "pages": [
+                  "buero/unterlagen-anfordern",
+                  "buero/nachfassen",
+                  "buero/unterlagen-hochladen",
+                  "buero/unterlagen-pruefen",
+                  "buero/auswertung"
+                ]
+              },
+              {
+                "group": "Finanzierung, Notariat, Abschluss",
+                "pages": [
+                  "buero/finanzierung",
+                  "buero/notartermin",
+                  "buero/notar-paket",
+                  "buero/abschliessen-oder-abbrechen"
+                ]
+              },
+              {
+                "group": "Team und Einstellungen",
+                "pages": [
+                  "buero/team",
+                  "buero/urlaub-und-ausscheiden",
+                  "buero/dein-konto",
+                  "buero/abrechnung-und-daten"
+                ]
+              },
+              {
+                "group": "Verbindungen",
+                "pages": [
+                  "buero/crm",
+                  "buero/ki-assistent",
+                  "buero/ki-assistent-nutzen"
+                ]
+              },
+              {
+                "group": "Als Gast",
+                "pages": [
+                  "buero/als-gast"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Für die Finanzierungsberatung",
+            "groups": [
+              {
+                "group": "Einstieg",
+                "pages": [
+                  "finanzierung/ueberblick"
+                ]
+              },
+              {
+                "group": "Von einem Maklerbüro eingeladen",
+                "pages": [
+                  "finanzierung/auftrag-ansehen",
+                  "finanzierung/entscheidung-eintragen"
+                ]
+              },
+              {
+                "group": "Mit eigenem Finanzierungsbüro",
+                "pages": [
+                  "finanzierungsbuero/ueberblick",
+                  "finanzierungsbuero/kaufvorgang-anlegen",
+                  "finanzierungsbuero/entscheidung-eintragen",
+                  "finanzierungsbuero/makler-einladen"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Hilfe",
+            "groups": [
+              {
+                "group": "Hilfe",
+                "pages": [
+                  "hilfe/meldungen",
+                  "hilfe/dateien-vorbereiten",
+                  "hilfe/e-mails",
+                  "hilfe/begriffe",
+                  "hilfe/kontakt"
+                ]
+              }
+            ]
           }
         ]
       }
@@ -59,11 +258,33 @@
       {
         "header": "CloseFlow",
         "items": [
-          { "label": "Website", "href": "https://www.getcloseflow.de" },
-          { "label": "Impressum", "href": "https://www.getcloseflow.de/impressum" },
-          { "label": "Datenschutz", "href": "https://www.getcloseflow.de/datenschutz" }
+          {
+            "label": "Website",
+            "href": "https://www.getcloseflow.de"
+          },
+          {
+            "label": "Impressum",
+            "href": "https://www.getcloseflow.de/impressum"
+          },
+          {
+            "label": "Datenschutz",
+            "href": "https://www.getcloseflow.de/datenschutz"
+          }
         ]
       }
     ]
+  },
+  "icons": {
+    "library": "lucide"
+  },
+  "variables": {
+    "supportEmail": "info@getcloseflow.de"
+  },
+  "errors": {
+    "404": {
+      "redirect": false,
+      "title": "Diese Seite gibt es nicht",
+      "description": "Beginnen Sie auf der [Startseite](/) oder nutzen Sie die Suche."
+    }
   }
 }
