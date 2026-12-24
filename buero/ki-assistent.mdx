@@ -1,7 +1,7 @@
 ---
 title: "KI-Assistenten verbinden"
 description: "Claude, ChatGPT oder einen anderen Assistenten mit CloseFlow verbinden und festlegen, was er darf."
-keywords: ["ki", "claude", "chatgpt", "mistral", "langdock", "mcp", "connector", "assistent"]
+keywords: ["ki", "claude", "chatgpt", "mistral", "langdock", "cursor", "mcp", "connector", "assistent"]
 ---
 
 Du kannst CloseFlow in einem Chat bedienen, zum Beispiel mit „Was ist heute dran?“. Dafür verbindest du einen KI-Assistenten, den du schon benutzt.
@@ -18,20 +18,30 @@ Du kannst CloseFlow in einem Chat bedienen, zum Beispiel mit „Was ist heute dr
 
 ## Das brauchst du
 
-- einen Assistenten, der eigene Verbindungen erlaubt. Oft heißen sie dort „Connector“ oder „MCP-Server“. MCP ist der Name der Steckverbindung zwischen Assistent und Programm. Ob dein Tarif das enthält, steht beim Anbieter.
+- einen Assistenten, der eigene Verbindungen erlaubt, zum Beispiel Claude, ChatGPT, Mistral, Langdock oder Cursor. Eigene Verbindungen heißen dort oft „Connector“ oder „MCP-Server“. MCP ist der Name der Steckverbindung zwischen Assistent und Programm. Ob dein Tarif das enthält, steht beim Anbieter.
 - deinen Passkey
+
+Nutzt ihr den Assistenten mit einem Tarif für Teams oder Unternehmen, darf dort oft nur etwas hinzufügen, wer ihn bei euch verwaltet. Frag diese Person, bevor du beginnst.
 
 ## So verbindest du
 
 <Steps>
-  <Step title="Adresse kopieren">
-    Klicke unten links auf deinen Namen, dann auf **KI-Assistenten** und **MCP verbinden**. Klicke auf **Adresse kopieren**.
+  <Step title="KI-Assistenten öffnen">
+    Klicke unten links auf deinen Namen, dann auf **KI-Assistenten**. Hast du schon einen Assistenten verbunden, klicke dort auf **MCP verbinden**.
   </Step>
-  <Step title="Im Assistenten einfügen">
-    Öffne die Einstellungen deines Assistenten, lege eine neue Verbindung an und füge die Adresse ein.
+  <Step title="CloseFlow im Assistenten hinzufügen">
+    Suche deinen Assistenten in der Liste.
+
+    | Assistent | So geht es |
+    | --- | --- |
+    | Claude | Klicke auf **Verbinden**. Claude öffnet sich, Name und Adresse sind ausgefüllt. Bestätige dort. |
+    | Claude Team oder Enterprise | Wer Claude bei euch verwaltet, klickt in CloseFlow in der Zeile „Claude“ auf **Für die Organisation hinzufügen** und bestätigt in Claude. Danach verbindet sich jede Person selbst in Claude. |
+    | Cursor | Klicke auf **Verbinden**. Cursor öffnet sich auf deinem Gerät. Bestätige dort. |
+    | ChatGPT, Mistral, Langdock | Klicke auf **Einrichten** und dann auf **Adresse kopieren**. Darunter steht, wo du die Adresse einfügst. |
+    | jeder andere | Klicke bei **Anderer Assistent** auf **Einrichten** und dann auf **Adresse kopieren**. Füge sie in deinem Assistenten als neue Verbindung ein. |
   </Step>
   <Step title="Anmelden">
-    Es öffnet sich eine Seite von CloseFlow. Melde dich mit deinem Passkey an.
+    Es öffnet sich eine Seite von CloseFlow. Melde dich mit deinem Passkey an. Bist du es schon, siehst du gleich die Rechte.
   </Step>
   <Step title="Rechte festlegen">
     Beim ersten Mal ist alles eingeschaltet. Gehe die Liste durch und schalte aus, was du nicht brauchst.
@@ -40,6 +50,10 @@ Du kannst CloseFlow in einem Chat bedienen, zum Beispiel mit „Was ist heute dr
     Klicke auf **Verbinden**.
   </Step>
 </Steps>
+
+<Check title="Ergebnis">
+  Du kommst zurück zu deinem Assistenten. In CloseFlow steht er jetzt unter **KI-Assistenten**.
+</Check>
 
 ## Was du erlauben kannst
 
@@ -65,6 +79,26 @@ Unter **KI-Assistenten** klickst du auf **Berechtigungen bearbeiten** oder auf *
 Die Verbindung endet auch von selbst: nach 30 Tagen ohne Nutzung und spätestens 90 Tage nach dem Verbinden. Dann verbindest du neu.
 
 Personen mit der Rolle „Inhaberin oder Inhaber“ oder „Verwaltung“ sehen unter **Büroeinstellungen** und **KI-Zugang** alle Verbindungen im Büro. Sie können sie trennen oder den Zugang für alle ausschalten.
+
+## Wenn etwas nicht klappt
+
+<AccordionGroup>
+  <Accordion title="Nach dem Klick auf „Verbinden“ öffnet sich nichts">
+    Cursor muss auf diesem Gerät installiert sein. Hilft das nicht, klicke über der Liste auf **Adresse kopieren** und füge die Adresse in den Einstellungen deines Assistenten ein.
+  </Accordion>
+  <Accordion title="„Dieses Programm nennt sich …“">
+    CloseFlow kennt die Adresse dieses Assistenten nicht und nennt ihn „Unbekanntes Programm“. Das ist normal bei jedem Assistenten, der nicht mit Namen in der Liste steht, und bei Programmen auf deinem Gerät. Auch bei Cursor kann es vorkommen. Verbinde ihn nur, wenn du das Verbinden gerade selbst gestartet hast. Sonst klicke auf **Abbrechen**.
+  </Accordion>
+  <Accordion title="„Das hat mit dem Passkey nicht geklappt.“">
+    Versuche es noch einmal. Liegt dein Passkey auf einem anderen Gerät, starte das Verbinden dort.
+  </Accordion>
+  <Accordion title="„Der Assistent wurde nicht verbunden.“">
+    Beginne im Assistenten noch einmal.
+  </Accordion>
+  <Accordion title="„Dein Büro hat den Zugang für KI-Assistenten ausgeschaltet.“">
+    Einschalten können ihn Personen mit der Rolle „Inhaberin oder Inhaber“ oder „Verwaltung“ unter **Büroeinstellungen** und **KI-Zugang**.
+  </Accordion>
+</AccordionGroup>
 
 ## Weiter
 
