@@ -30,8 +30,7 @@
     }
   },
   "appearance": {
-    "default": "light",
-    "strict": true
+    "default": "system"
   },
   "navigation": {
     "languages": [
