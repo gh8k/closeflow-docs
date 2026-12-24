@@ -5,3 +5,8 @@
 # Draft content
 drafts/
 *.draft.mdx
+
+# Arbeitsunterlagen, gehören nicht auf die Seite
+research_notes/
+reports/
+AGENTS.md

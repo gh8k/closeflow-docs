@@ -2,72 +2,68 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "CloseFlow",
+  "description": "Anleitungen für CloseFlow, die Software für die Kaufabwicklung von Immobilien.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#014BAA",
+    "light": "#7FB0FA",
+    "dark": "#014BAA"
   },
   "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
   "logo": {
     "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "dark": "/logo/dark.svg",
+    "href": "https://www.getcloseflow.de"
   },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+  "fonts": {
+    "heading": {
+      "family": "Schibsted Grotesk",
+      "source": "/fonts/SchibstedGrotesk-SemiBold.woff2",
+      "format": "woff2",
+      "weight": 600
+    },
+    "body": {
+      "family": "Schibsted Grotesk",
+      "source": "/fonts/SchibstedGrotesk-Regular.woff2",
+      "format": "woff2",
+      "weight": 400
     }
   },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+  "appearance": {
+    "default": "light",
+    "strict": true
+  },
+  "navigation": {
+    "languages": [
+      {
+        "language": "de",
+        "default": true,
+        "groups": [
+          {
+            "group": "CloseFlow",
+            "pages": ["index"]
+          }
+        ]
+      }
     ]
   },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Zur Website",
+      "href": "https://www.getcloseflow.de"
     }
+  },
+  "footer": {
+    "links": [
+      {
+        "header": "CloseFlow",
+        "items": [
+          { "label": "Website", "href": "https://www.getcloseflow.de" },
+          { "label": "Impressum", "href": "https://www.getcloseflow.de/impressum" },
+          { "label": "Datenschutz", "href": "https://www.getcloseflow.de/datenschutz" }
+        ]
+      }
+    ]
   }
 }
