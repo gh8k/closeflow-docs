@@ -12,7 +12,8 @@ Käufer, Verkäuferinnen und Verkäufer, Finanzierungsberatung und Notariat. Nie
 - `main` ist die öffentliche Seite <https://docs.getcloseflow.de>. Bis CloseFlow live geht, steht dort nur der Hinweis
   auf den Start.
 - `vorschau` enthält die vollständigen Docs. Zum Start wird `vorschau` nach `main` übernommen.
-- Das Repository ist öffentlich. Wer `vorschau` hochlädt, macht den Text lesbar.
+- Dafür gibt es einen Pull Request im Entwurf. Er wird erst zum Start zusammengeführt, denn damit gehen die Docs live.
+- Das Repository ist öffentlich. Alles auf `vorschau` ist damit auf GitHub lesbar.
 
 ## Quelle der Wahrheit
 
@@ -67,11 +68,12 @@ Marke, Farben und Logo: `../closeflow/docs/marke/regeln.md`.
 
 ## Vor dem Start prüfen
 
-- Hilfe-Adresse: steht einmal als `supportEmail` in `docs.json`. Sie muss zu der Adresse in den E-Mails der App passen.
+- Hilfe-Adresse `hilfe@getcloseflow.de`: Das Postfach muss eingerichtet sein. Sie steht einmal als `supportEmail` in
+  `docs.json` und muss dieselbe sein wie in den E-Mails der App (`MAIL_SUPPORT_ADDRESS`).
 - Listen der Unterlagen, Aufgaben und Angaben: Sie geben den ausgelieferten Katalog wieder. Weicht der Katalog im
   Betrieb ab, die Seiten `buero/objektunterlagen`, `buero/phasen`, `buero/aufgaben`, `kaeufer/welche-unterlagen` und
   `verkaeufer/welche-unterlagen` anpassen.
-- `buero/auswertung`: stimmt nur, wenn die Auswertung im Betrieb läuft.
+- `buero/auswertung`: Die Auswertung läuft laut Inhaber zum Start. Vor dem Zusammenführen im Betrieb nachsehen.
 - Lesertest: drei bis fünf Personen je Rolle lösen eine echte Aufgabe nur mit diesen Seiten. Zuerst Einladung,
   Sichtbarkeit der Unterlagen und die Zeit zwischen Notartermin und Zahlung.
 - Fachliche Durchsicht der Seiten zu Notariat, Kaufpreis, Förderung und der Begriffe.

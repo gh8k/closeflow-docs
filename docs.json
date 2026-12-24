@@ -278,7 +278,7 @@
     "library": "lucide"
   },
   "variables": {
-    "supportEmail": "info@getcloseflow.de"
+    "supportEmail": "hilfe@getcloseflow.de"
   },
   "errors": {
     "404": {
