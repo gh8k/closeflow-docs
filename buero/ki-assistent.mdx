@@ -1,0 +1,105 @@
+---
+title: "KI-Assistenten verbinden"
+description: "Claude, ChatGPT oder einen anderen Assistenten mit CloseFlow verbinden und festlegen, was er darf."
+keywords: ["ki", "claude", "chatgpt", "mistral", "langdock", "cursor", "mcp", "connector", "assistent"]
+---
+
+Du kannst CloseFlow in einem Chat bedienen, zum Beispiel mit „Was ist heute dran?“. Dafür verbindest du einen KI-Assistenten, den du schon benutzt.
+
+<Note title="Hinweis">
+  CloseFlow schaltet diese Funktion für jedes Büro einzeln frei. Fehlt über deinem Namen der Punkt **KI-Assistenten**, schreib an [{{supportEmail}}](mailto:{{supportEmail}}).
+</Note>
+
+## Klärt das vorher im Büro
+
+- Euer Büro wählt den Assistenten und ist dafür verantwortlich. CloseFlow prüft ihn nicht.
+- Was der Assistent aus CloseFlow liest, geht an seinen Anbieter. Klärt, ob ihr das dürft und welcher Vertrag dafür nötig ist.
+- Der Assistent bekommt aus CloseFlow keine Dateien, Ausweisdaten oder Kontodaten. Gibst du ihm selbst eine Datei, liest er sie.
+
+## Das brauchst du
+
+- einen Assistenten, der eigene Verbindungen erlaubt, zum Beispiel Claude, ChatGPT, Mistral, Langdock oder Cursor. Eigene Verbindungen heißen dort oft „Connector“ oder „MCP-Server“. MCP ist der Name der Steckverbindung zwischen Assistent und Programm. Ob dein Tarif das enthält, steht beim Anbieter.
+- deinen Passkey
+
+Nutzt ihr den Assistenten mit einem Tarif für Teams oder Unternehmen, darf dort oft nur etwas hinzufügen, wer ihn bei euch verwaltet. Frag diese Person, bevor du beginnst.
+
+## So verbindest du
+
+<Steps>
+  <Step title="KI-Assistenten öffnen">
+    Klicke unten links auf deinen Namen, dann auf **KI-Assistenten**. Hast du schon einen Assistenten verbunden, klicke dort auf **MCP verbinden**.
+  </Step>
+  <Step title="CloseFlow im Assistenten hinzufügen">
+    Suche deinen Assistenten in der Liste.
+
+    | Assistent | So geht es |
+    | --- | --- |
+    | Claude | Klicke auf **Verbinden**. Claude öffnet sich, Name und Adresse sind ausgefüllt. Bestätige dort. |
+    | Claude Team oder Enterprise | Wer Claude bei euch verwaltet, klickt in CloseFlow in der Zeile „Claude“ auf **Für die Organisation hinzufügen** und bestätigt in Claude. Danach verbindet sich jede Person selbst in Claude. |
+    | Cursor | Klicke auf **Verbinden**. Cursor öffnet sich auf deinem Gerät. Bestätige dort. |
+    | ChatGPT, Mistral, Langdock | Klicke auf **Einrichten** und dann auf **Adresse kopieren**. Darunter steht, wo du die Adresse einfügst. |
+    | jeder andere | Klicke bei **Anderer Assistent** auf **Einrichten** und dann auf **Adresse kopieren**. Füge sie in deinem Assistenten als neue Verbindung ein. |
+  </Step>
+  <Step title="Anmelden">
+    Es öffnet sich eine Seite von CloseFlow. Melde dich mit deinem Passkey an. Bist du es schon, siehst du gleich die Rechte.
+  </Step>
+  <Step title="Rechte festlegen">
+    Beim ersten Mal ist alles eingeschaltet. Gehe die Liste durch und schalte aus, was du nicht brauchst.
+  </Step>
+  <Step title="Verbinden">
+    Klicke auf **Verbinden**.
+  </Step>
+</Steps>
+
+<Check title="Ergebnis">
+  Du kommst zurück zu deinem Assistenten. In CloseFlow steht er jetzt unter **KI-Assistenten**.
+</Check>
+
+## Was du erlauben kannst
+
+| Schalter | Damit kann der Assistent |
+| --- | --- |
+| **Kaufvorgänge und Aufgaben** | lesen, wie es steht. Ohne diesen Schalter geht nichts anderes. |
+| **Namen und Kontaktdaten** | E-Mail-Adressen und Telefonnummern sehen. Sonst steht dort „Käufer 1“. |
+| **Eigene Aufgaben anlegen und erledigen** | deine Aufgaben führen |
+| **Kaufvorgänge anlegen und Parteien einladen** | neue Kaufvorgänge beginnen und Angaben eintragen |
+| **Unterlagen anfordern und ablegen** | Anforderungen schicken und Dateien ablegen |
+| **Notartermin eintragen** | den Termin festhalten, nur im Maklerbüro |
+| **Erinnerungen senden** | mit festem Text erinnern |
+| **Übergeben, abschließen und entscheiden** | Unterlagen bestätigen und ablehnen, Kaufvorgänge abschließen und abbrechen. Im Maklerbüro auch das Notar-Paket senden, im Finanzierungsbüro die Entscheidung eintragen. Vieles davon ist endgültig. |
+
+<Note title="Hinweis">
+  Beginne mit den ersten drei Schaltern. Die übrigen kannst du später jederzeit einschalten. Der Assistent darf nie mehr als du selbst.
+</Note>
+
+## Rechte ändern oder trennen
+
+Unter **KI-Assistenten** klickst du auf **Berechtigungen bearbeiten** oder auf **Trennen**. Beides wirkt sofort.
+
+Die Verbindung endet auch von selbst: nach 30 Tagen ohne Nutzung und spätestens 90 Tage nach dem Verbinden. Dann verbindest du neu.
+
+Personen mit der Rolle „Inhaberin oder Inhaber“ oder „Verwaltung“ sehen unter **Büroeinstellungen** und **KI-Zugang** alle Verbindungen im Büro. Sie können sie trennen oder den Zugang für alle ausschalten.
+
+## Wenn etwas nicht klappt
+
+<AccordionGroup>
+  <Accordion title="Nach dem Klick auf „Verbinden“ öffnet sich nichts">
+    Cursor muss auf diesem Gerät installiert sein. Hilft das nicht, klicke über der Liste auf **Adresse kopieren** und füge die Adresse in den Einstellungen deines Assistenten ein.
+  </Accordion>
+  <Accordion title="„Dieses Programm nennt sich …“">
+    CloseFlow kennt die Adresse dieses Assistenten nicht und nennt ihn „Unbekanntes Programm“. Das ist normal bei jedem Assistenten, der nicht mit Namen in der Liste steht, und bei Programmen auf deinem Gerät. Auch bei Cursor kann es vorkommen. Verbinde ihn nur, wenn du das Verbinden gerade selbst gestartet hast. Sonst klicke auf **Abbrechen**.
+  </Accordion>
+  <Accordion title="„Das hat mit dem Passkey nicht geklappt.“">
+    Versuche es noch einmal. Liegt dein Passkey auf einem anderen Gerät, starte das Verbinden dort.
+  </Accordion>
+  <Accordion title="„Der Assistent wurde nicht verbunden.“">
+    Beginne im Assistenten noch einmal.
+  </Accordion>
+  <Accordion title="„Dein Büro hat den Zugang für KI-Assistenten ausgeschaltet.“">
+    Einschalten können ihn Personen mit der Rolle „Inhaberin oder Inhaber“ oder „Verwaltung“ unter **Büroeinstellungen** und **KI-Zugang**.
+  </Accordion>
+</AccordionGroup>
+
+## Weiter
+
+[Was du den Assistenten fragen kannst](/buero/ki-assistent-nutzen)

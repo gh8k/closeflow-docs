@@ -17,57 +17,7 @@
   font-display: swap;
 }
 
-.start-hinweis {
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 1.5rem;
-  min-height: calc(100dvh - 4.25rem);
-  padding: 4rem max(1.5rem, calc((100vw - 60rem) / 2));
-  background: #014baa;
-  color: #ffffff;
-}
-
-.start-hinweis h1 {
-  max-width: 18ch;
-  margin: 0;
-  font-size: clamp(2.25rem, 1.6rem + 3vw, 4rem);
-  font-weight: 500;
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-  color: #ffffff;
-}
-
-.start-hinweis p {
-  max-width: 38rem;
-  margin: 0;
-  font-size: 1.25rem;
-  line-height: 1.5;
-  color: #ffffff;
-}
-
-.start-hinweis a {
-  color: #ffffff;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-
-.start-hinweis .start-hinweis-recht {
-  display: flex;
-  gap: 1.5rem;
-  margin-top: 2rem;
-  font-size: 1rem;
-}
-
 /* Es gibt nur eine Sprache, also keine Auswahl. */
 [data-layout-item="language-menu"] {
-  display: none !important;
-}
-
-/* Solange nur der Hinweis steht, gibt es nichts zu suchen und keine Navigation. */
-body:has(.start-hinweis) [data-layout-item="search-entry"],
-body:has(.start-hinweis) [data-layout-item="mobile-nav-trigger"],
-body:has(.start-hinweis) [data-layout-item="phone-nav-trigger"] {
   display: none !important;
 }
