@@ -59,6 +59,15 @@ Code oder in der App nachgesehen wurde. Fehlt eine Angabe, wird sie weggelassen 
   „pseudonymisiert“). Die Auswertung schlägt vor, ein Mensch entscheidet.
 - Keine Rechts- oder Steuerberatung. Zahlen, die sich ändern (Steuersätze, Förderbeträge), nicht nennen.
 
+## Videos
+
+- Je Anleitung höchstens ein Video, im Abschnitt „So …“ vor den Schritten. Die Anleitung bleibt ohne Video vollständig.
+- Einbau mit `<Frame caption="Titel, Dauer, ohne Ton">` und `<video controls className="aspect-video">`, Datei in `videos/`,
+  benannt nach Bereich und Seite. Mintlify nimmt Dateien unter 20 MB.
+- Gedreht wird in `../closeflow-social-media/recordings/screen`, siehe die README dort. Nach einem neuen Dreh rechnet
+  `./docs.sh <video>` die Fassung für die Docs neu. Im Bild stehen nur erfundene Daten.
+- Ändert sich die Oberfläche einer Anleitung, das Video neu drehen oder herausnehmen.
+
 ## Was nicht in die Docs gehört
 
 - Die Verwaltung der Plattform, technische Begriffe, Fehler des Produkts als Fehlerliste.
@@ -74,6 +83,8 @@ Marke, Farben und Logo: `../closeflow/docs/marke/regeln.md`.
   Betrieb ab, die Seiten `buero/objektunterlagen`, `buero/phasen`, `buero/aufgaben`, `kaeufer/welche-unterlagen` und
   `verkaeufer/welche-unterlagen` anpassen.
 - `buero/auswertung`: Die Auswertung läuft laut Inhaber zum Start. Vor dem Zusammenführen im Betrieb nachsehen.
+- Videos auf `buero/unterlagen-pruefen`: Sie zeigen „Die automatische Auswertung ist nicht eingerichtet“. Mit
+  eingeschalteter Auswertung neu drehen (`review-document`, `reject-document`).
 - Lesertest: drei bis fünf Personen je Rolle lösen eine echte Aufgabe nur mit diesen Seiten. Zuerst Einladung,
   Sichtbarkeit der Unterlagen und die Zeit zwischen Notartermin und Zahlung.
 - Fachliche Durchsicht der Seiten zu Notariat, Kaufpreis, Förderung und der Begriffe.
